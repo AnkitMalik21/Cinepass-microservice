@@ -1,0 +1,11 @@
+com\cinepass\movieservice\entity\Showtime.class
+com\cinepass\movieservice\service\MovieService.class
+com\cinepass\movieservice\entity\Movie$MovieBuilder.class
+com\cinepass\movieservice\entity\Movie.class
+com\cinepass\movieservice\repository\MovieRepository.class
+com\cinepass\movieservice\entity\Showtime$ShowtimeBuilder.class
+com\cinepass\movieservice\security\SecurityContextFilter.class
+com\cinepass\movieservice\controller\MovieController.class
+com\cinepass\movieservice\repository\ShowtimeRepository.class
+com\cinepass\movieservice\MovieServiceApplication.class
+com\cinepass\movieservice\config\SecurityConfig.class

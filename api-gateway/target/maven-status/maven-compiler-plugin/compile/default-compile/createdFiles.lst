@@ -1,0 +1,4 @@
+com\cinepass\apigateway\config\GatewayConfig.class
+com\cinepass\apigateway\util\JwtUtil.class
+com\cinepass\apigateway\ApiGatewayApplication.class
+com\cinepass\apigateway\filter\JwtAuthenticationFilter.class
